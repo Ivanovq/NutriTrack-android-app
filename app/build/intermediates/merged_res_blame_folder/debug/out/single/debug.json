@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_activity_nutrition_tracker.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_nutrition_tracker.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-merged_res-44:/layout_dialog_quick_log.xml.flat",
+        "source": "com.nutritrack.app-main-46:/layout/dialog_quick_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_activity_recipe_detail.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_recipe_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_item_ingredient_recipe.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\item_ingredient_recipe.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_activity_meal_plan.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_meal_plan.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-merged_res-44:/layout_activity_meal_plan.xml.flat",
+        "source": "com.nutritrack.app-main-46:/layout/activity_meal_plan.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_activity_ingredient_search.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_ingredient_search.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-merged_res-44:/layout_activity_ingredient_search.xml.flat",
+        "source": "com.nutritrack.app-main-46:/layout/activity_ingredient_search.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-merged_res-44:/layout_item_calorie_log.xml.flat",
+        "source": "com.nutritrack.app-main-46:/layout/item_calorie_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-merged_res-44:/layout_item_ingredient_recipe.xml.flat",
+        "source": "com.nutritrack.app-main-46:/layout/item_ingredient_recipe.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-merged_res-44:/layout_activity_recipe_detail.xml.flat",
+        "source": "com.nutritrack.app-main-46:/layout/activity_recipe_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_item_recipe.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\item_recipe.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_item_calorie_log.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\item_calorie_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_item_meal.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\item_meal.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-merged_res-44:/layout_activity_nutrition_tracker.xml.flat",
+        "source": "com.nutritrack.app-main-46:/layout/activity_nutrition_tracker.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\layout_dialog_quick_log.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\dialog_quick_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-merged_res-44:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    }
+]

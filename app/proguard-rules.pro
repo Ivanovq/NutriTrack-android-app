@@ -1,0 +1,6 @@
+-keep class com.nutritrack.app.models.** { *; }
+-keep class com.nutritrack.app.db.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**

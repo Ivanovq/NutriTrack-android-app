@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-mergeDebugResources-43:/layout/item_calorie_log.xml",
+        "source": "com.nutritrack.app-main-46:/layout/item_calorie_log.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-mergeDebugResources-43:/layout/activity_recipe_detail.xml",
+        "source": "com.nutritrack.app-main-46:/layout/activity_recipe_detail.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-mergeDebugResources-43:/layout/dialog_quick_log.xml",
+        "source": "com.nutritrack.app-main-46:/layout/dialog_quick_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\item_calorie_log.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\item_calorie_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\activity_nutrition_tracker.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_nutrition_tracker.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\item_ingredient_recipe.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\item_ingredient_recipe.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-mergeDebugResources-43:/layout/activity_meal_plan.xml",
+        "source": "com.nutritrack.app-main-46:/layout/activity_meal_plan.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\activity_recipe_detail.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_recipe_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\activity_meal_plan.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_meal_plan.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-mergeDebugResources-43:/layout/item_ingredient_recipe.xml",
+        "source": "com.nutritrack.app-main-46:/layout/item_ingredient_recipe.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-mergeDebugResources-43:/layout/activity_nutrition_tracker.xml",
+        "source": "com.nutritrack.app-main-46:/layout/activity_nutrition_tracker.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\item_meal.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\item_meal.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\item_recipe.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\item_recipe.xml"
+    },
+    {
+        "merged": "com.nutritrack.app-mergeDebugResources-43:/layout/activity_ingredient_search.xml",
+        "source": "com.nutritrack.app-main-46:/layout/activity_ingredient_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\activity_ingredient_search.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\activity_ingredient_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-mergeDebugResources-43:\\layout\\dialog_quick_log.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.nutritrack.app-main-46:\\layout\\dialog_quick_log.xml"
+    }
+]

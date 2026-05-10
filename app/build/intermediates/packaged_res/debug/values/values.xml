@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="meal_types">
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Dinner</item>
+        <item>Snack</item>
+    </string-array>
+    <color name="black">#FF000000</color>
+    <color name="green_100">#C8E6C9</color>
+    <color name="green_600">#43A047</color>
+    <color name="ic_launcher_background">#43A047</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_600">#00897B</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">NutriTrack</string>
+    <style name="Theme.NutriTrack" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_600</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/green_100</item>
+        <item name="colorSecondary">@color/teal_600</item>
+    </style>
+</resources>
